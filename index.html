@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>CineManager - Deep Purple Edition</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <header class="cyber-header">
+        <div class="glitch-wrapper">
+            <h1 class="glitch" data-text="CineManager_v3.0">CineManager_v3.0</h1>
+        </div>
+        <div id="top5" class="quadro-neon">
+            <span class="placeholder">SISTEMA PRONTO PARA REGISTRO...</span>
+        </div>
+    </header>
+
+    <div class="main-layout">
+        
+        <section class="logs-container">
+            <h2 class="section-title">DB_HISTORICO</h2>
+            <div id="media" class="custom-scroll">
+                <p class="empty-msg">AGUARDANDO ENTRADA DE DADOS...</p>
+            </div>
+        </section>
+
+        <aside class="form-container">
+            <div class="glass-card">
+                <h3>NOVO_ALUNO</h3>
+                <div class="field">
+                    <label>IDENTIFICAÇÃO</label>
+                    <input type="text" id="Nome" placeholder="NOME DO ALUNO...">
+                </div>
+                
+                <div class="grid-notas">
+                    <div class="field">
+                        <label>NOTA_01</label>
+                        <input type="number" id="nota1" placeholder="0.0">
+                    </div>
+                    <div class="field">
+                        <label>NOTA_02</label>
+                        <input type="number" id="nota2" placeholder="0.0">
+                    </div>
+                </div>
+
+                <button id="btnCadastrar" class="btn-cyber">
+                    EXECUTAR_UPLOAD
+                </button>
+            </div>
+        </aside>
+
+    </div>
+
+    <script src="cadastro.js"></script>
+</body>
+</html>
